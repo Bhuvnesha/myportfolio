@@ -25,3 +25,53 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+# Personal Portfolio - Angular Application
+
+This project is a personal portfolio website for **Bhuvanesh A**, built using **Angular**.  
+It showcases professional experience, skills, work projects, personal projects, and provides contact details.
+
+The application is structured using Angular best practices – feature-based modules, reusable shared components, and routing for navigation between pages.
+
+---
+
+## 🌐 Live Demo (optional)
+If deployed, add link here:
+
+
+---
+
+## 🛠️ Built With
+| Technology | Purpose |
+|-----------|---------|
+| **Angular** | SPA framework |
+| **SCSS** | Global and component-level styling |
+| **TypeScript** | Logic and type safety |
+| **HTML5** | UI structure |
+| **Bootstrap / Custom CSS** | Layout & styling (optional) |
+
+---
+
+## 📁 Project Structure
+
+src/app/
+│
+├── core/ # Singleton services
+│ └── contact.service.ts
+│
+├── shared/ # Reusable components
+│ ├── header/
+│ ├── footer/
+│ ├── hero/
+│ └── project-card/
+│
+├── pages/ # Each page = one Angular component
+│ ├── home/
+│ ├── about/
+│ ├── projects/
+│ ├── personal-projects/
+│ └── contact/
+│
+├── app-routing.module.ts # SPA route configuration
+└── app.component.* # Root shell layout
+
